@@ -22,6 +22,38 @@
             color: #ff5aa5;
         }
     }
+
+    &__circle {
+        position: relative;
+        width: 800px;
+        height: 600px;
+        margin: 0 auto;
+    }
+
+    &__dot {
+        cursor: pointer;
+        fill: #ccc;
+        transition:
+            fill 0.3s,
+            transform 0.3s;
+
+        &:hover {
+            fill: #888;
+            transform: scale(1.05);
+        }
+
+        &.active {
+            fill: #007bff;
+            transform: scale(1.1);
+        }
+    }
+
+    &__dot-label {
+        font-size: 14px;
+        fill: #333;
+        pointer-events: none;
+        user-select: none;
+    }
 }
 .timeline__events {
     margin-top: 20px;
