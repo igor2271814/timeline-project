@@ -1,0 +1,33 @@
+.timeline {
+    padding: 40px;
+
+    &__title {
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+
+    &__years {
+        display: flex;
+        gap: 24px;
+    }
+
+    &__year {
+        font-size: 48px;
+        font-weight: bold;
+
+        &--form {
+            color: #5a5dff;
+        }
+        &--to {
+            color: #ff5aa5;
+        }
+    }
+}
+.timeline__events {
+    margin-top: 20px;
+    padding-left: 20px;
+
+    li {
+        margin-bottom: 8px;
+    }
+}
